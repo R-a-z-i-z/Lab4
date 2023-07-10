@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <link rel="stylesheet" href="~/StyleSheet.css">
+    @RenderSection("Styles",required: false)
+</head>
+<body class="@ViewData["BodyClass"]">
+    <nav>
+        <ul>
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="Home" asp-action="Index">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="Fans" asp-action="Index">Fans</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" asp-controller="SportClubs" asp-action="Index">Sport Clubs</a>
+            </li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        @RenderBody()
+    </div>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

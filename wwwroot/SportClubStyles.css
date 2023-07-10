@@ -1,0 +1,59 @@
+﻿/* Body and background styling */
+body.Sport-Club {
+    background-image: url('https://static.wixstatic.com/media/96ba71_3320d4302b334647bf3f6579bb21a1f2~mv2.png/v1/fill/w_925,h_505,al_c,q_90,usm_0.66_1.00_0.01,enc_auto/96ba71_3320d4302b334647bf3f6579bb21a1f2~mv2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    height: 100vh;
+    box-sizing: border-box;
+    color: #fff; /* Change font color to white */
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    color: #000; /* Change font color to black */
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Button styling */
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+    .btn:hover {
+        background-color: #0056b3;
+    }
+
+/* Heading styling */
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Paragraph styling */
+p {
+    margin-bottom: 10px;
+}

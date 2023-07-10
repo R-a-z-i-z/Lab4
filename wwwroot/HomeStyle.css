@@ -1,0 +1,45 @@
+﻿/* Body and background styling linking the pic to all pages */
+body {
+    background-image: url('https://img.freepik.com/premium-photo/modern-loft-gym-fitness_105762-1701.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center bottom;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
+    height: 100vh; /* Set body height to 100% of viewport height */
+    box-sizing: border-box;
+}
+
+/* Sidebar styling section */
+.nav-item {
+    list-style-type: none;
+    padding: 8px;
+    text-align: center;
+    background-color: darkred;
+}
+
+    .nav-item a {
+        text-decoration: none;
+        color: #666;
+        display: block;
+    }
+
+        .nav-item a:hover {
+            background-color: #ddd;
+        }
+
+/* Content styling */
+.container {
+    padding: 10px;
+    margin-left: 200px;
+    box-sizing: border-box;
+}
+
+/* Header styling */
+header {
+    background-color: aliceblue;
+    border-bottom: solid 1px black;
+    padding: 10px;
+    margin: 0;
+}
